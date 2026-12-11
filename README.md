@@ -23,13 +23,13 @@ El flujo abarca desde la auditoría y limpieza del dataset hasta la evaluación 
 * **Conjunto de prueba (3.745 imágenes):** exactitud de **91,21%** y **AUC ROC de 0,9725** (F1 de **0,9095** en gatos y **0,9146** en perros)
 * **Búsqueda visual (Top-5 sin filtro):** **87,49%** de coincidencia de especie con el *embedding* de 256 dimensiones del clasificador frente a **75,12%** con la proyección contrastiva de 128 dimensiones
 
-## 🛠️ Stack Tecnológico
+##  Stack Tecnológico
 
 * **Lenguaje y cómputo:** Python, PyTorch, `torchvision`, NumPy, Pandas[cite: 1]
 * **Evaluación y visualización:** scikit-learn, Matplotlib, Pillow
 * **Interfaz:** Gradio
 
-## ▶️ Uso
+## Uso
 
 * **Modo demo en CPU (`ENTRENAR = False`):** carga los artefactos y pesos guardados para probar la clasificación y la búsqueda de imágenes similares de forma ágil
 * **Entrenamiento completo (`ENTRENAR = True`):** ejecuta descarga, auditoría, preprocesamiento, líneas base, experimentos, evaluación en *test*, entrenamiento de la proyección y demo
